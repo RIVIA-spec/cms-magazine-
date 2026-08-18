@@ -1,0 +1,97 @@
+
+> proptech-syria@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3000
+   - Network:      http://10.2.0.2:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.5s (1855 modules)
+ GET / 200 in 4387ms
+ GET / 200 in 187ms
+ GET / 200 in 1758ms
+ ✓ Compiled in 1847ms (1855 modules)
+ GET / 200 in 752ms
+ ✓ Compiled in 1216ms (1855 modules)
+ GET / 200 in 270ms
+ ✓ Compiled in 372ms (1855 modules)
+ GET / 200 in 216ms
+ ✓ Compiled in 1424ms (1855 modules)
+ ✓ Compiled in 381ms (274 modules)
+ ✓ Compiled in 2s (1855 modules)
+ ✓ Compiled in 2.4s (1855 modules)
+ ✓ Compiled in 1086ms (1855 modules)
+ ✓ Compiled in 413ms (825 modules)
+ ✓ Compiled in 1375ms (1855 modules)
+ ✓ Compiled in 925ms (1855 modules)
+ ✓ Compiled in 646ms (840 modules)
+ ✓ Compiled in 1827ms (1855 modules)
+ GET / 200 in 1080ms
+ ○ Compiling /articles/[slug] ...
+ ✓ Compiled /articles/[slug] in 6.6s (1871 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 6.1s (2217 modules)
+ GET /glossary 500 in 14611ms
+ GET /about 500 in 14618ms
+ GET /articles/urban-data-reshaping-investment-damascus 500 in 14543ms
+ GET /articles/proptech-stack-for-real-estate-operators 500 in 14448ms
+ GET /reports 500 in 14726ms
+ ○ Compiling /category/[slug] ...
+ ✓ Compiled /category/[slug] in 3.2s (2219 modules)
+ GET /articles/digital-twin-city-operations-syria 500 in 3817ms
+ GET /category/smart-cities 500 in 4039ms
+ GET /category/proptech 500 in 4037ms
+ GET /category/real-estate-intelligence 500 in 4037ms
+ GET /category/digital-twins 500 in 4039ms
+ ○ Compiling /reports/[slug] ...
+ ✓ Compiled /reports/[slug] in 1332ms (2224 modules)
+ GET /reports/aleppo-commercial-real-estate-digital-readiness 500 in 1526ms
+ GET /reports/damascus-market-report-2026 500 in 1792ms
+ GET / 500 in 518ms
+ GET / 500 in 383ms
+ GET / 500 in 567ms
+ ✓ Compiled in 1385ms (2204 modules)
+ GET / 200 in 42ms
+ GET / 500 in 11898ms
+ GET / 500 in 178ms
+ ✓ Compiled in 542ms (995 modules)
+ ✓ Compiled in 922ms (2204 modules)
+ ✓ Compiled in 458ms (995 modules)
+ ✓ Compiled in 477ms (995 modules)
+ ✓ Compiled in 846ms (2204 modules)
+ ✓ Compiled in 436ms (995 modules)
+ ✓ Compiled in 519ms (995 modules)
+ ✓ Compiled in 1029ms (2203 modules)
+ ✓ Compiled in 556ms (995 modules)
+ ✓ Compiled in 476ms (995 modules)
+ ✓ Compiled in 764ms (2203 modules)
+ ✓ Compiled in 472ms (995 modules)
+ ✓ Compiled in 1146ms (2201 modules)
+ ✓ Compiled in 469ms (995 modules)
+ ✓ Compiled in 455ms (995 modules)
+ ✓ Compiled in 473ms (995 modules)
+ ✓ Compiled in 462ms (995 modules)
+ ✓ Compiled in 493ms (995 modules)
+ ✓ Compiled in 771ms (2201 modules)
+ ✓ Compiled in 873ms (995 modules)
+ ✓ Compiled in 1388ms (2201 modules)
+ ✓ Compiled in 1096ms (2201 modules)
+ ✓ Compiled in 1414ms (2201 modules)
+ ✓ Compiled in 1616ms (631 modules)
+ ✓ Compiled in 1099ms (611 modules)
+ ✓ Compiled in 1733ms (428 modules)
+ ✓ Compiled in 731ms (428 modules)
+ ✓ Compiled in 553ms (428 modules)
+ ✓ Compiled in 632ms (428 modules)
+ ✓ Compiled in 627ms (428 modules)
+ ✓ Compiled in 1571ms (428 modules)
+ ✓ Compiled in 605ms (428 modules)
+ ✓ Compiled in 1794ms (428 modules)
+ ✓ Compiled in 833ms (428 modules)
+ ✓ Compiled in 589ms (428 modules)
+ ✓ Compiled in 1567ms (428 modules)
+ ✓ Compiled in 689ms (428 modules)
+ ✓ Compiled in 656ms (428 modules)

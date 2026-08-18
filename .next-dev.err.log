@@ -1,0 +1,361 @@
+ ⨯ ./components/home/hero.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\home\hero.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/home/hero.tsx
+./app/(site)/page.tsx
+ ⨯ ./components/home/hero-visual.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\home\hero-visual.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/home/hero-visual.tsx
+./components/home/hero.tsx
+./app/(site)/page.tsx
+ ⨯ ./components/home/hero-canvas.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\home\hero-canvas.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/home/hero-canvas.tsx
+./components/home/hero-visual.tsx
+ ⨯ ./components/home/hero-canvas.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\home\hero-canvas.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/home/hero-canvas.tsx
+./components/home/hero-visual.tsx
+ ⨯ ./components/layout/header.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\layout\header.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/layout/header.tsx
+./app/layout.tsx
+ ⨯ ./components/layout/mobile-nav.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\layout\mobile-nav.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/layout/mobile-nav.tsx
+./app/layout.tsx
+ ⨯ ./components/layout/site-logo.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\layout\site-logo.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/layout/site-logo.tsx
+./components/layout/mobile-nav.tsx
+ ⨯ ./components/layout/site-logo.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\layout\site-logo.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/layout/site-logo.tsx
+./components/layout/mobile-nav.tsx
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\glossary\page.js:423:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\glossary\page.js:426:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/glossary'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\about\page.js:454:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\about\page.js:457:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/about'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\articles\[slug]\page.js:575:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\articles\[slug]\page.js:578:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/articles/urban-data-reshaping-investment-damascus'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\articles\[slug]\page.js:575:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\articles\[slug]\page.js:578:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/articles/proptech-stack-for-real-estate-operators'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\reports\page.js:487:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\reports\page.js:490:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/reports'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\articles\[slug]\page.js:575:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\articles\[slug]\page.js:578:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/articles/digital-twin-city-operations-syria'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\category\[slug]\page.js:487:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\category\[slug]\page.js:490:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/category/smart-cities'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\category\[slug]\page.js:487:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\category\[slug]\page.js:490:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/category/proptech'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\category\[slug]\page.js:487:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\category\[slug]\page.js:490:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/category/real-estate-intelligence'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\category\[slug]\page.js:487:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\category\[slug]\page.js:490:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/category/digital-twins'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\reports\[slug]\page.js:498:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\reports\[slug]\page.js:501:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/reports/aleppo-commercial-real-estate-digital-readiness'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\reports\[slug]\page.js:498:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\reports\[slug]\page.js:501:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/reports/damascus-market-report-2026'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:586:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:589:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:586:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:589:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:586:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:589:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:586:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:589:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\pages\_document.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\pages\\_document.js'
+}
+ ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:586:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:589:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\pages\_document.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\pages\\_document.js'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:586:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:589:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\pages\_document.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\pages\\_document.js'
+}
+[Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\routes-manifest.json'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\vendor-chunks\react-icons.js'
+    at <unknown> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:586:47)
+    at Object.<anonymous> (C:\Users\Focus\Desktop\New folder (6)\.next\server\app\(site)\page.js:589:3) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\vendor-chunks\\react-icons.js',
+  page: '/'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\server\pages\_document.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\server\\pages\\_document.js'
+}
+[Error: ENOENT: no such file or directory, open 'C:\Users\Focus\Desktop\New folder (6)\.next\routes-manifest.json'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\Focus\\Desktop\\New folder (6)\\.next\\routes-manifest.json'
+}
+ ⨯ ./components/home/featured-grid.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\home\featured-grid.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/home/featured-grid.tsx
+./app/(site)/page.tsx
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\Focus\Desktop\New folder (6)\.next\cache\webpack\client-development-fallback\0.pack.gz_' -> 'C:\Users\Focus\Desktop\New folder (6)\.next\cache\webpack\client-development-fallback\0.pack.gz'
+ ⨯ ./components/home/latest-articles.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\home\latest-articles.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/home/latest-articles.tsx
+./app/(site)/page.tsx
+ ⨯ ./components/home/reports-section.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\home\reports-section.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/home/reports-section.tsx
+./app/(site)/page.tsx
+ ⨯ ./components/shared/section-heading.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\shared\section-heading.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/shared/section-heading.tsx
+./app/(site)/page.tsx
+ ⨯ ./components/cards/article-card.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\cards\article-card.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/cards/article-card.tsx
+./components/home/featured-grid.tsx
+./app/(site)/page.tsx
+ ⨯ ./components/home/category-pills.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\home\category-pills.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/home/category-pills.tsx
+./app/(site)/page.tsx
+ ⨯ ./components/layout/sidebar.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from C:\Users\Focus\Desktop\New folder (6)\components\layout\sidebar.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/layout/sidebar.tsx
+./app/(site)/page.tsx

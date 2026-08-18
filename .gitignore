@@ -1,0 +1,9 @@
+.next
+node_modules
+dist
+.env
+.env.local
+.dev.vars
+.open-next
+.wrangler-tmp
+npm-debug.log*
